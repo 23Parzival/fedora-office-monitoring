@@ -9,17 +9,17 @@ A small office of three to five employees has no dedicated IT staff and no way o
 
 Docmentation we used: 
 
-Alerting rules, covering the alert:, expr:, for: and annotations: fields: https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/
-PromQL, the language used in expr: (for example up{job="office-nodes"} == 0 and rate(...)): https://prometheus.io/docs/prometheus/latest/querying/basics/
-Templates in annotations, for {{ $labels.machine }}: https://prometheus.io/docs/prometheus/latest/configuration/template_reference/
-What each node_exporter metric means (node_filesystem_avail_bytes, node_cpu_seconds_total and so on): https://github.com/prometheus/node_exporter
+- Alerting rules, covering the alert:, expr:, for: and annotations: fields: https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/
+- PromQL, the language used in expr: (for example up{job="office-nodes"} == 0 and rate(...)): https://prometheus.io/docs/prometheus/latest/querying/basics/
+- Templates in annotations, for {{ $labels.machine }}: https://prometheus.io/docs/prometheus/latest/configuration/template_reference/
+- What each node_exporter metric means (node_filesystem_avail_bytes, node_cpu_seconds_total and so on): https://github.com/prometheus/node_exporter
 
-Prometheus configuration, covering global, alerting, rule_files, scrape_configs, static_configs and labels: https://prometheus.io/docs/prometheus/latest/configuration/configuration/
+- Prometheus configuration, covering global, alerting, rule_files, scrape_configs, static_configs and labels: https://prometheus.io/docs/prometheus/latest/configuration/-configuration/
 
-Alertmanager configuration, covering the smtp_* settings, route, receivers and email_configs: https://prometheus.io/docs/alerting/latest/configuration/
-What Alertmanager does (grouping, silences, resolved emails): https://prometheus.io/docs/alerting/latest/alertmanager/
+- Alertmanager configuration, covering the smtp_* settings, route, receivers and email_configs: https://prometheus.io/docs/alerting/latest/configuration/
+- What Alertmanager does (grouping, silences, resolved emails): https://prometheus.io/docs/alerting/latest/alertmanager/
 
-Google's help page for app passwords: https://support.google.com/accounts/answer/185833
+- Google's help page for app passwords: https://support.google.com/accounts/answer/185833
 
-Bash heredocs (<<'END'), in the Bash manual: https://www.gnu.org/software/bash/manual/bash.html#Here-Documents
-YAML syntax, the format of all three files: https://yaml.org/spec/1.2.2/ + youtube videos since its quite long
+- Bash heredocs (<<'END'), in the Bash manual: https://www.gnu.org/software/bash/manual/bash.html#Here-Documents
+- YAML syntax, the format of all three files: https://yaml.org/spec/1.2.2/ + youtube videos since its quite long
