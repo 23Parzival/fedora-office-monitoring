@@ -6,6 +6,7 @@ A small office of three to five employees has no dedicated IT staff and no way o
 |------|-----------|
 | [`INSTALL.docx`](INSTALL.docx) | Step-by-step setup guide, with a screenshot of every installer screen: the Fedora Workstation admin/monitoring hub, the Fedora Server client and the Debian client |
 | [`MONITORING_SETUP.docx`](MONITORING_SETUP.docx) | Continues INSTALL.docx: Prometheus, node_exporter and Grafana on the hub, node_exporter on both clients, with a screenshot of every step |
+| [`SECURITY.docx`](SECURITY.docx) | Continues MONITORING_SETUP.docx: SSH with the admin's key only and stricter firewalls on all three machines, with a screenshot of every step |
 
 Docmentation we used: 
 
@@ -23,3 +24,16 @@ Docmentation we used:
 
 - Bash heredocs (<<'END'), in the Bash manual: https://www.gnu.org/software/bash/manual/bash.html#Here-Documents
 - YAML syntax, the format of all three files: https://yaml.org/spec/1.2.2/ + youtube videos since its quite long
+
+Security (SECURITY.docx):
+
+- sshd_config options, for PermitRootLogin, PasswordAuthentication and KbdInteractiveAuthentication, and the Include line that reads sshd_config.d: https://man.openbsd.org/sshd_config
+- sshd -t and sshd -T (check the config, print the settings in use): https://man.openbsd.org/sshd
+- ssh-keygen, used to make the admin's ed25519 key: https://man.openbsd.org/ssh-keygen
+- ssh-copy-id, used to put the key on both clients: https://manpages.debian.org/trixie/openssh-client/ssh-copy-id.1.en.html
+- SSH on Debian, where the service is called ssh and not sshd: https://wiki.debian.org/SSH
+
+- firewalld on Fedora (zones, services, --permanent and --reload): https://docs.fedoraproject.org/en-US/quick-docs/firewalld/
+- What zones are and how the default zone works (FedoraWorkstation vs public): https://firewalld.org/documentation/zone/
+- firewall-cmd options (--set-default-zone, --remove-service, --list-all): https://firewalld.org/documentation/man-pages/firewall-cmd.html
+- Rich rules, for allowing one port from one address only: https://firewalld.org/documentation/man-pages/firewalld.richlanguage.html
